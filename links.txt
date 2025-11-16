@@ -1,0 +1,5 @@
+https://www.kaggle.com/code/chaudaryfarhan/exercise-syntax-variables-and-numbers
+
+https://www.kaggle.com/code/chaudaryfarhan/exercise-functions-and-getting-help
+
+https://www.kaggle.com/code/chaudaryfarhan/exercise-booleans-and-conditionals
